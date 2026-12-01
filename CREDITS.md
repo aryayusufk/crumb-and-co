@@ -12,7 +12,7 @@ yang baik. Foto bersifat ilustrasi untuk proyek portofolio.
 | menu-chocolate-brownies.webp | Kartu menu: Chocolate Brownies | Aveedibya Dey | https://unsplash.com/id/foto/sepotong-kue-cokelat-dengan-beberapa-sendok-es-krim-di-atasnya-Zd_5jkP1x8c |
 | menu-strawberry-shortcake.webp | Kartu menu: Strawberry Shortcake | Tyler Coleman | https://unsplash.com/id/foto/berbagai-macam-kue-kue-di-atas-piring-keramik-putih-FtWQhwpe1qc |
 | menu-burnt-cheesecake.webp | Kartu menu: Burnt Cheesecake | Rosa Sepanta | https://unsplash.com/id/foto/sepotong-kue-di-piring-putih-LzHrmneJJfA |
-| menu-cinnamon-roll.webp | Kartu menu: Cinnamon Roll | Aurela Redenica | https://unsplash.com/id/foto/seekor-ular-melingkar-DeLJxhQQwMA |
+| menu-cinnamon-roll.webp | Kartu menu: Cinnamon Roll | Skyler Ewing | https://unsplash.com/id/foto/beberapa-donat-di-piring-_4--5HHgruo |
 | menu-iced-signature-latte.webp | Kartu menu: Iced Signature Latte | Aneta Voborilova | https://unsplash.com/id/foto/gelas-berisi-es-krim-dan-minuman-AM5WbYLL3E4 |
 | about-interior.webp | About Us | Kouji Tsuru | https://unsplash.com/id/foto/meja-dan-kursi-kayu-coklat-_AHIpMeesBw |
 
