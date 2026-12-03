@@ -1,0 +1,85 @@
+@import "tailwindcss";
+
+/* ===== Design tokens (sumber: Figma, lihat docs/DESIGN-SPEC.md) ===== */
+@theme static {
+  /* Hanya warna brand yang tersedia. Palet bawaan Tailwind dimatikan. */
+  --color-*: initial;
+  --color-cream: #F7F1E8;
+  --color-sand: #EFE4D2;
+  --color-white: #FFFFFF;
+  --color-cocoa: #51453B;
+  --color-mocha: #6E5F52;
+  --color-honey: #E8B86D;
+  --color-honey-light: #F0CB8F;
+  --color-caramel: #8A5A1C;
+  --color-espresso: #3B2F27;
+  --color-green: #1E7B4B;
+  --color-green-dark: #186A40;
+  --color-taupe: #8C7762;
+  --color-blue: #1F5FBF;
+  --color-brick: #A62B1F;
+
+  --font-*: initial;
+  --font-heading: "Playfair Display", Georgia, serif;
+  --font-body: "Poppins", system-ui, sans-serif;
+
+  /* Nama radius sama dengan Figma: sm 8, md 12, lg 20, full 999 */
+  --radius-*: initial;
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 20px;
+  --radius-full: 999px;
+
+  --shadow-*: initial;
+  --shadow-card: 0 4px 16px rgb(81 69 59 / 0.08);
+  --shadow-floating: 0 6px 20px rgb(81 69 59 / 0.16);
+
+  /* Lebar isi maksimal (utilitas: max-w-content) */
+  --container-content: 1200px;
+}
+
+/* Spasi memakai skala bawaan Tailwind (angka x 4px): p-5 = 20px, py-16 = 64px, dst.
+   Breakpoint bawaan: md 768px, lg 1024px, xl 1280px. */
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 5.5rem; /* navbar sticky ±81px */
+  }
+  @media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+  }
+  body {
+    background-color: var(--color-cream);
+    color: var(--color-cocoa);
+    font-family: var(--font-body);
+    font-size: 16px;
+    line-height: 26px;
+  }
+  /* Cincin fokus: Blue di latar terang, Honey di latar Espresso */
+  :focus-visible {
+    outline: 2px solid var(--color-blue);
+    outline-offset: 2px;
+  }
+  .on-dark :focus-visible {
+    outline-color: var(--color-honey);
+  }
+}
+
+/* ===== Text styles (ukuran/tinggi baris dari Figma) ===== */
+@layer components {
+  .text-h1 { font-family: var(--font-heading); font-weight: 700; font-size: 36px; line-height: 44px; }
+  .text-h2 { font-family: var(--font-heading); font-weight: 700; font-size: 28px; line-height: 36px; }
+  .text-h3 { font-family: var(--font-heading); font-weight: 600; font-size: 20px; line-height: 28px; }
+  @media (min-width: 1024px) {
+    .text-h1 { font-size: 56px; line-height: 64px; }
+    .text-h2 { font-size: 40px; line-height: 48px; }
+    .text-h3 { font-size: 22px; line-height: 30px; }
+  }
+  .text-body   { font-weight: 400; font-size: 16px; line-height: 26px; }
+  .text-small  { font-weight: 400; font-size: 14px; line-height: 22px; }
+  .text-label  { font-weight: 600; font-size: 13px; line-height: 18px; letter-spacing: 0.08em; text-transform: uppercase; }
+  .text-button { font-weight: 600; font-size: 16px; line-height: 24px; }
+  .text-nav    { font-weight: 500; font-size: 16px; line-height: 24px; }
+  .text-price  { font-weight: 600; font-size: 18px; line-height: 26px; }
+}
