@@ -2,7 +2,7 @@
 
 Landing page fiktif toko kue **Crumb & Co.** (Blok M, Jakarta Selatan) untuk proyek portofolio web design dan development. Semua informasi (alamat, kontak, testimoni) bersifat fiktif.
 
-Situs live: _diisi setelah deploy pertama_
+Situs live: [https://crumb-and-co-fawn.vercel.app/](https://crumb-and-co-fawn.vercel.app/)
 
 ## Teknologi
 
