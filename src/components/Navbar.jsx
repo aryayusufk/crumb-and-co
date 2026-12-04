@@ -2,6 +2,7 @@ import { useEffect, useRef, useState } from 'react'
 import Button from './Button'
 import logo from '../assets/logo/logo-horizontal-light.svg'
 import { waLink } from '../data/contact'
+import Container from './Container'
 
 const links = [
   { label: 'Our Menu', href: '#our-menu' },
@@ -43,7 +44,7 @@ export default function Navbar() {
 
   return (
     <header className="sticky top-0 z-50 border-b border-sand bg-cream">
-      <div className="mx-auto flex h-16 max-w-content items-center justify-between px-5 md:px-8 lg:h-auto lg:py-4">
+      <Container className="flex h-16 items-center justify-between lg:h-auto lg:py-4">
         <a href="#top" onClick={close}>
           <img
             src={logo}
@@ -105,7 +106,7 @@ export default function Navbar() {
             )}
           </svg>
         </button>
-      </div>
+      </Container>
 
       {/* Latar redup di bawah panel */}
       {open && (
