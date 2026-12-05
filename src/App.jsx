@@ -1,6 +1,6 @@
 import Navbar from './components/Navbar'
 import Hero from './components/Hero'
-import MenuCard from './components/menuCard'
+import MenuCard from './components/MenuCard'
 import { menu } from './data/menu'
 
 export default function App() {
